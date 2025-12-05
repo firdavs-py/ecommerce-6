@@ -1,17 +1,11 @@
-# shoe-shop-homepage
+# View
+(https://ecommerce-the6.netlify.app/)
+
+
+# shop-homepage
 
     Responsive Ecommerce Website With 360 Degrees Product Viewer Using HTML SASS JavaScript
 
-# Video tutorial
-
-    https://youtu.be/BChtNPdBsgc
-
-# Resource
-
-    Boxicons: https://boxicons.com/
-    Google font: https://fonts.google.com/
-    Swiper: https://swiperjs.com/
-    js-cloudimage-360-view: https://scaleflex.github.io/js-cloudimage-360-view/
 
 # Preview
 
